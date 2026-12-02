@@ -17,5 +17,6 @@ public class Exercicio3 {
             }
         }
         System.out.println("Quantidade de vetores True: " + contadorTrue);
+        sc.close();
     }
 }

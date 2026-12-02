@@ -19,5 +19,6 @@ public class Exercicio5 {
             mensagem = "O nome não está na lista.";
         }
         System.out.println(mensagem);
+        sc.close();
     }
 }

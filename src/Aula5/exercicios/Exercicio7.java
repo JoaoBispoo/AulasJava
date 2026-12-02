@@ -20,5 +20,6 @@ public class Exercicio7 {
             }
         }
         System.out.print("A soma da matriz é de: " + soma);
+        sc.close();
     }
 }

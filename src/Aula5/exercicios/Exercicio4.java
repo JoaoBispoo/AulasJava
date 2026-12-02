@@ -16,5 +16,6 @@ public class Exercicio4 {
         }
         double media = soma / vetor.length;
         System.out.println("A media foi de: " + media);
+        sc.close();
     }
 }

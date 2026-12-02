@@ -21,6 +21,6 @@ public class Exercicio6 {
             }
         }
         System.out.println("A soma da matriz é de: " + soma);
-
+        sc.close();
     }
 }
